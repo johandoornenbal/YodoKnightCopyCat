@@ -23,6 +23,10 @@ The installer builds, tests, ad-hoc signs and verifies the VST3, then installs i
 3. **LUFS Match** attenuates learned snapshots to the quietest measured slot, up to 24 dB. The measurement is taken from Knightcat’s output before this gain adjustment. **Listen to Original** passes the latency-aligned input for a quick check.
 4. Save at least two slots and click **Blind Compare**. The wrapper hides the editor and randomizes the saved slots into **1**, **2** and, when three slots are saved, **3**. Each number maps to a different slot for the duration of the trial. **Reveal** highlights the selected slot. Close any separate Knightcat windows before starting.
 
+![Blind Compare with three numbered choices and a Reveal button](docs/blind-compare.png)
+
+*Blind Compare with three saved slots.*
+
 The DAW project saves the current Knightcat settings, snapshots and their LUFS readings. Keep Knightcat installed to reopen that state. If the bundle moves, use **Locate Knightcat…** to reconnect it. If Knightcat is unavailable, the wrapper passes audio through while retaining the saved data.
 
 ## Verification and attribution
