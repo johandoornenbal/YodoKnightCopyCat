@@ -4,7 +4,7 @@ A stereo VST3 wrapper for the installed [Knightcat](https://github.com/knightsna
 
 ## Install on an Apple Silicon Mac
 
-Install the native Apple Silicon **Knightcat VST3** separately. If you build it from source, follow its own installation instructions. YodoKnightCopyCat looks in the usual user and system VST3 directories for `Knightcat.vst3`. Use **Locate Knightcat…** if yours is elsewhere.
+The installer reuses a compatible Knightcat VST3 from the standard user or system folders. On a fresh setup, it builds the original Knightcat VST3 from a pinned upstream revision and installs it beside YodoKnightCopyCat.
 
 Close REAPER or your DAW before installing. With Xcode Command Line Tools and CMake 3.22+ installed, open a native Apple Silicon terminal:
 
@@ -14,7 +14,9 @@ cd YodoKnightCopyCat
 bash scripts/build-sign-install-mac.sh
 ```
 
-The installer builds, tests, ad-hoc signs and verifies the VST3, then installs it to `~/Library/Audio/Plug-Ins/VST3`. Rescan plugins or reopen the DAW. If you have a prebuilt bundle, use `bash scripts/build-sign-install-mac.sh --install-only "/path/to/YodoKnightCopyCat.vst3"`. Run the installer with `--help` for path overrides.
+The installer builds and tests the wrapper, then ad-hoc signs and verifies the bundles before installing them to `~/Library/Audio/Plug-Ins/VST3`. Building Knightcat requires Git and internet access. Rescan plugins or reopen the DAW when installation finishes.
+
+If you have a prebuilt wrapper bundle, use `bash scripts/build-sign-install-mac.sh --install-only "/path/to/YodoKnightCopyCat.vst3"`. This also builds and installs Knightcat if needed. Run the installer with `--help` for path overrides. If you install to a nonstandard folder, use **Locate Knightcat…** in the wrapper.
 
 ## Compare settings
 
